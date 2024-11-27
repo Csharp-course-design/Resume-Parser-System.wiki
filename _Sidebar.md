@@ -1,7 +1,5 @@
 - [Home](./Home)
-
 ---
-
 - [概述](./概述)
 - 各部分详细设计
   - [C# API](./Csharp-API)
@@ -13,8 +11,6 @@
 - DAL
   - [DataBaseControl 说明](./DataBaseControl-说明)
   - [数据库操作接口说明](./数据库操作接口说明)
-
 ---
-
 - [C#组件开发规划](Csharp-组件开发规划)
 - [杂项](./杂项)
