@@ -19,13 +19,7 @@
   - [DataBaseControl 说明](./DataBaseControl-说明)
   - [数据库操作接口说明](./数据库操作接口说明)
   - [针对项目需求的改进](./针对项目需求的改进)
-
-######
-
 - [Function](./Function)
-
-######
-
 - [FormFactory](./FormFactory)
 
 ######
