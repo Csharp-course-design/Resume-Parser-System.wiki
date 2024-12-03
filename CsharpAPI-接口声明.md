@@ -1,4 +1,4 @@
-以下是 `IServer` 接口的详细说明文档：
+> ### 以下是 `IServer` 接口的详细说明文档：
 
 ---
 
@@ -52,8 +52,6 @@ ResumeFile file = new ResumeFile("path/to/resume.pdf");
 ResumeImfo resume = server.ExtractResumeFile(file);
 Console.WriteLine(resume.Name);
 ```
-
----
 
 #### 2. **`GetSkillGrade`**
 
