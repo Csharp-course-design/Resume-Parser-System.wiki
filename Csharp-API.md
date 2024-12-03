@@ -23,6 +23,8 @@
 
 - 技能评估
 
+> [技能评估API](https://wiki.xiaoxizn.com/#portrait-result-skill)
+
   - 输入：
     - `ResumeFile`类型的对象
 
