@@ -48,7 +48,7 @@ ResumeImfo ExtractResumeFile(ResumeFile resumeFile);
 
 **示例**：
 ```csharp
-ResumeFile file = new ResumeFile("path/to/resume.pdf");
+ResumeFile file = ResumeFileFactory.Get("path/to/resume.pdf");
 ResumeImfo resume = server.ExtractResumeFile(file);
 Console.WriteLine(resume.Name);
 ```
@@ -78,7 +78,7 @@ Dictionary<string, double> GetSkillGrade(ResumeFile resumeFile);
 
 **示例**：
 ```csharp
-ResumeFile file = new ResumeFile("path/to/resume.pdf");
+ResumeFile file = ResumeFileFactory.Get("path/to/resume.pdf");
 Dictionary<string, double> skillGrades = server.GetSkillGrade(file);
 
 foreach (var skill in skillGrades)
